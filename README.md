@@ -1,25 +1,51 @@
 <h1 align="center">Hey 👋, I'm Yuga</h1>
-<h3 align="center">Developer | Problem Solver | Lifelong Learner</h3>
+
+<h3 align="center">
+🚀 Flutter Developer | Problem Solver | Open Source Enthusiast
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Flutter+Developer;LeetCode+Problem+Solver;Building+Real+World+Projects;Always+Learning+New+Things" />
+</p>
 
 ---
 
-## 🧑‍💻 About Me
+## 💫 About Me
 
-- 🎓 I'm intrested in building meaningful tech solutions  
-- 🌱 Currently diving deep into **Full Stack Web Development** and **Data Structures**  
-- 💡 I enjoy solving real-world problems through code  
-- 🧩 Problem Solving on platforms like [LeetCode](https://leetcode.com/yuga_leetcode_01/)  
-- 📫 Reach me at: ec1yugat@gmail.com
+- 📱 Flutter Developer passionate about building real-world apps  
+- 🌐 Interested in Full Stack Development & Cloud Technologies  
+- 🧠 Regular LeetCode Problem Solver  
+- 🚀 Love creating useful and scalable applications  
+- 🎵 Creator of **NeuroBeat** – Music Streaming App  
+- 🔥 Active GitHub Contributor with PR workflow experience  
+
+📫 **Email:** ec1yugat@gmail.com
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Tech Stack
 
-- 💻 **Languages:** JavaScript, C, C++, Python, Java
-- 🌐 **Frontend:** HTML, CSS, React.js  
-- 🧠 **Backend:** Node.js
-- 🗃️ **Databases:** Supabase, Firebase
-- 🔧 **Tools:** Git, GitHub, VS Code
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,js,python,html,css,react,nodejs,mysql,git,github,vscode,linux" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Yuga-04&show_icons=true&theme=tokyonight&hide_border=true"/>
+  
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Yuga-04&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Yuga-04&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
@@ -31,40 +57,67 @@
 
 ---
 
+## 🚀 Featured Projects
+
+### 🎵 NeuroBeat
+Flutter music app with:
+- 🎧 Offline Music Playback  
+- 🌍 Online Streaming  
+- 📂 Local Audio Management  
+
 ---
 
-## 📈 GitHub Stats
+### 💼 ERPNext Integrations
+- 📧 Zoho Mail → ERPNext Automation  
+- 🧾 Internship Certificate Automation  
+- 🔗 REST API Integrations  
+
+---
+
+### 🧠 LeetCode Daily Challenge
+- ☕ Java Solutions  
+- 📅 Daily Structured Uploads  
+- ✨ Clean README Format  
+
+---
+
+## 📈 Contribution Graph
 
 <p align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=yuga-04&show_icons=true&theme=dark" width="48%" style="height: 200px;" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuga-04&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
 
+## 🌱 Currently Learning
 
-## 📊 Most Used Languages
+- ⚡ Advanced Flutter  
+- 🧠 Data Structures & Algorithms  
+- ☁️ Backend & APIs  
+- 🐳 Docker Basics  
+
+---
+
+## 🤝 Connect With Me
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuga-04&layout=compact&theme=tokyonight" width="40%" />
+
+<a href="https://www.linkedin.com/in/yugathiayagarajan/">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="mailto:ec1yugat@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
+<a href="https://leetcode.com/u/yuga_leetcode_01/">
+  <img src="https://cdn.simpleicons.org/leetcode" width="48" />
+</a>
+
 </p>
 
 ---
 
-## 🧩 Currently Learning
-
-- 🔍 Advanced JavaScript Concepts  
-- ⚛️ React + Hooks + Context API  + Components
-- 🌍 API Integration  
-- 🧠 Dynamic Programming on LeetCode  
-
----
-
-## 🤝 Let's Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/yugathiayagarajan/)
-- 📧 [Email](mailto:ec1yugat@gmail.com)
-- 🧠 [LeetCode](https://leetcode.com/yuga_leetcode_01/)
-
----
-
-_Thanks for visiting my profile! If you like what you see, feel free to ⭐️ a project or connect with me!_
+<p align="center">
+✨ <b>Code • Build • Learn • Repeat</b> ✨
+</p>
